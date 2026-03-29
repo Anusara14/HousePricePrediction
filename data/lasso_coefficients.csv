@@ -1,0 +1,281 @@
+,0
+MS SubClass,-0.007903900267716164
+Lot Frontage,0.007110286238873062
+Lot Area,0.016526731332547406
+Overall Qual,0.07964873248467466
+Overall Cond,0.04259233262501165
+Year Built,0.0
+Year Remod/Add,0.0
+Mas Vnr Area,0.0015606904432631835
+BsmtFin SF 1,0.027502167706308672
+BsmtFin SF 2,0.0051808279158026506
+Bsmt Unf SF,-0.0
+Total Bsmt SF,0.0
+1st Flr SF,0.00045644551111060825
+2nd Flr SF,0.0
+Low Qual Fin SF,0.0
+Gr Liv Area,0.08407591544246183
+Bsmt Full Bath,0.0
+Bsmt Half Bath,-0.0
+Full Bath,0.0011047654650847695
+Half Bath,0.001971605167291352
+Bedroom AbvGr,-0.0
+Kitchen AbvGr,-0.004142101311067219
+TotRms AbvGrd,0.0030030280785092412
+Fireplaces,0.009530909635493585
+Garage Yr Blt,0.0024221010022562398
+Garage Cars,0.017634201243438175
+Garage Area,0.007704428355370668
+Wood Deck SF,0.00813114717244396
+Open Porch SF,0.0045685388854825705
+Enclosed Porch,0.007443494083614488
+3Ssn Porch,0.0012194577244864586
+Screen Porch,0.013357088179614868
+Pool Area,0.0
+Misc Val,0.00034914245402792885
+Mo Sold,0.000201346978467897
+Yr Sold,-0.0018608663137063585
+TotalSF,0.06864499146615538
+TotalBath,0.017517439931300283
+HouseAge,-0.049137535379332326
+RemodAge,-0.017468650071630305
+IsRemodeled,-0.004900108120018956
+HasPool,0.001755572158305731
+HasGarage,0.0
+MS Zoning_C (all),-0.01958798989368798
+MS Zoning_FV,0.0
+MS Zoning_I (all),0.0
+MS Zoning_RH,-0.0
+MS Zoning_RL,0.0001903438643810782
+MS Zoning_RM,-0.01709121498465587
+Street_Pave,0.004931218576473884
+Alley_None,-0.0025115389631020415
+Alley_Pave,-0.0
+Lot Shape_IR2,0.0024360219870247952
+Lot Shape_IR3,-0.0026338142491642113
+Lot Shape_Reg,0.0
+Land Contour_HLS,0.0015386934643268418
+Land Contour_Low,-0.0011426165588259377
+Land Contour_Lvl,0.0
+Utilities_NoSeWa,-0.0014421695574175167
+Utilities_NoSewr,-0.0017449033975841862
+Lot Config_CulDSac,0.004977075901584936
+Lot Config_FR2,-0.000619651397743296
+Lot Config_FR3,-0.0003869328406326057
+Lot Config_Inside,0.0
+Land Slope_Mod,0.00015753869716424857
+Land Slope_Sev,-0.0006977836024991686
+Neighborhood_Blueste,0.0004896461634226432
+Neighborhood_BrDale,-0.0024678222731868244
+Neighborhood_BrkSide,0.008022045040270355
+Neighborhood_ClearCr,0.0034447724624627574
+Neighborhood_CollgCr,-0.0
+Neighborhood_Crawfor,0.020704150029341468
+Neighborhood_Edwards,-0.005832899312318247
+Neighborhood_Gilbert,-0.0
+Neighborhood_Greens,0.003154025235447875
+Neighborhood_GrnHill,0.014412232362133608
+Neighborhood_IDOTRR,0.0
+Neighborhood_Landmrk,-0.0
+Neighborhood_MeadowV,-0.013200318266305288
+Neighborhood_Mitchel,-0.0
+Neighborhood_NAmes,-6.398936038781143e-05
+Neighborhood_NPkVill,0.0
+Neighborhood_NWAmes,-0.003939469828513383
+Neighborhood_NoRidge,0.004836155690130052
+Neighborhood_NridgHt,0.018090049569163134
+Neighborhood_OldTown,-0.0040708849432115725
+Neighborhood_SWISU,0.0015623060478220645
+Neighborhood_Sawyer,0.0018819338585441786
+Neighborhood_SawyerW,-0.002406454442682033
+Neighborhood_Somerst,0.010892637330465957
+Neighborhood_StoneBr,0.011029025172369004
+Neighborhood_Timber,0.0013240488671932824
+Neighborhood_Veenker,-0.0
+Condition 1_Feedr,-0.0012166197189417357
+Condition 1_Norm,0.012602250141999553
+Condition 1_PosA,0.0
+Condition 1_PosN,0.00406350376556529
+Condition 1_RRAe,-0.0
+Condition 1_RRAn,0.0004785608175999762
+Condition 1_RRNe,-0.0014096489391229618
+Condition 1_RRNn,0.0
+Condition 2_Feedr,-0.002715491574271984
+Condition 2_Norm,0.0019319782307014653
+Condition 2_PosA,0.004156616719552792
+Condition 2_PosN,-0.0
+Condition 2_RRAe,-0.00012124885203857738
+Condition 2_RRAn,-0.0
+Condition 2_RRNn,0.0
+Bldg Type_2fmCon,0.0
+Bldg Type_Duplex,-0.01069838077324966
+Bldg Type_Twnhs,-0.012478052003894785
+Bldg Type_TwnhsE,-0.0031985134570575923
+House Style_1.5Unf,0.00032500802933202894
+House Style_1Story,-0.002907078340085138
+House Style_2.5Fin,-0.003486517834225046
+House Style_2.5Unf,0.0
+House Style_2Story,-0.0047698647263884715
+House Style_SFoyer,0.0006082206990394148
+House Style_SLvl,0.0
+Roof Style_Gable,3.9327938849144916e-05
+Roof Style_Gambrel,-0.0
+Roof Style_Hip,-0.0
+Roof Style_Mansard,-0.002560716812082329
+Roof Style_Shed,0.0
+Roof Matl_Membran,0.0012223336592304714
+Roof Matl_Metal,0.0009023169924920983
+Roof Matl_Roll,0.0002996437679327424
+Roof Matl_Tar&Grv,-0.0
+Roof Matl_WdShake,-0.0
+Roof Matl_WdShngl,0.0033917136774148514
+Exterior 1st_AsphShn,0.0
+Exterior 1st_BrkComm,0.0034627082265482876
+Exterior 1st_BrkFace,0.012573713015729905
+Exterior 1st_CBlock,-0.0
+Exterior 1st_CemntBd,0.0
+Exterior 1st_HdBoard,-0.0
+Exterior 1st_ImStucc,-0.0
+Exterior 1st_MetalSd,0.003760403885050617
+Exterior 1st_Plywood,0.0
+Exterior 1st_PreCast,0.007666509375743435
+Exterior 1st_Stone,-0.0
+Exterior 1st_Stucco,0.0
+Exterior 1st_VinylSd,0.0015922379342987166
+Exterior 1st_Wd Sdng,0.0
+Exterior 1st_WdShing,0.0
+Exterior 2nd_AsphShn,0.0010782099300482592
+Exterior 2nd_Brk Cmn,0.0
+Exterior 2nd_BrkFace,-0.004066133249616485
+Exterior 2nd_CBlock,-0.0
+Exterior 2nd_CmentBd,0.002349292842284702
+Exterior 2nd_HdBoard,-0.0
+Exterior 2nd_ImStucc,-0.0
+Exterior 2nd_MetalSd,0.001854074616980702
+Exterior 2nd_Other,0.0
+Exterior 2nd_Plywood,-0.0
+Exterior 2nd_PreCast,4.237030728297554e-05
+Exterior 2nd_Stone,0.0
+Exterior 2nd_Stucco,0.0017183056493356842
+Exterior 2nd_VinylSd,0.0
+Exterior 2nd_Wd Sdng,0.0
+Exterior 2nd_Wd Shng,0.0
+Mas Vnr Type_BrkFace,-0.0
+Mas Vnr Type_CBlock,-0.006597482582203684
+Mas Vnr Type_None,0.0005885470732752961
+Mas Vnr Type_Stone,0.004150117263307573
+Exter Qual_Fa,0.0005014809923281483
+Exter Qual_Gd,-0.0
+Exter Qual_TA,-0.0
+Exter Cond_Fa,-0.00865446194268344
+Exter Cond_Gd,-0.0
+Exter Cond_Po,-0.008152896667681321
+Exter Cond_TA,0.0049287307639906425
+Foundation_CBlock,0.0018397898866076374
+Foundation_PConc,0.01259748726894361
+Foundation_Slab,0.0
+Foundation_Stone,0.004208444758391121
+Foundation_Wood,-0.0018700251823572306
+Bsmt Qual_Fa,-0.006819545411637352
+Bsmt Qual_Gd,-0.0039385424622281
+Bsmt Qual_None,-0.0
+Bsmt Qual_Po,0.0017630716753215417
+Bsmt Qual_TA,-0.0035278351983854964
+Bsmt Cond_Fa,-0.0
+Bsmt Cond_Gd,0.002690998780022891
+Bsmt Cond_None,-0.0
+Bsmt Cond_Po,0.0
+Bsmt Cond_TA,-0.0
+Bsmt Exposure_Gd,0.009649096394242815
+Bsmt Exposure_Mn,-0.0048216190508169575
+Bsmt Exposure_No,-0.01108744450305404
+Bsmt Exposure_None,-0.00385585391315361
+BsmtFin Type 1_BLQ,-0.0006836045077294567
+BsmtFin Type 1_GLQ,0.008150781968987218
+BsmtFin Type 1_LwQ,-0.0010998391122552808
+BsmtFin Type 1_None,-0.0
+BsmtFin Type 1_Rec,-0.0019466701279030616
+BsmtFin Type 1_Unf,-0.0
+BsmtFin Type 2_BLQ,-0.001150058365703704
+BsmtFin Type 2_GLQ,0.004447488176784915
+BsmtFin Type 2_LwQ,-0.0
+BsmtFin Type 2_None,-0.0017126457019555135
+BsmtFin Type 2_Rec,-0.0014299051665957983
+BsmtFin Type 2_Unf,0.0017620972352447213
+Heating_GasA,0.0
+Heating_GasW,0.003850982609405108
+Heating_Grav,-0.0107570962960947
+Heating_OthW,-0.0022501606410635926
+Heating_Wall,-0.0019000185837761384
+Heating QC_Fa,-0.0011852678099683242
+Heating QC_Gd,-0.0016429938217431797
+Heating QC_Po,-0.007402528250066221
+Heating QC_TA,-0.010846921134953651
+Central Air_Y,0.012964767263100661
+Electrical_FuseF,-0.0
+Electrical_FuseP,-0.0
+Electrical_Mix,0.0
+Electrical_SBrkr,-0.0
+Kitchen Qual_Fa,-0.010828525580975835
+Kitchen Qual_Gd,-0.013906072163842072
+Kitchen Qual_Po,0.0
+Kitchen Qual_TA,-0.019165044932132346
+Functional_Maj2,-0.008420530417813779
+Functional_Min1,0.0013163609284955195
+Functional_Min2,0.0
+Functional_Mod,0.0
+Functional_Sal,-0.01988239919962546
+Functional_Sev,-0.008143717264425504
+Functional_Typ,0.008756359551346639
+Fireplace Qu_Fa,0.0
+Fireplace Qu_Gd,0.00114174271411248
+Fireplace Qu_None,-0.0018439599808123793
+Fireplace Qu_Po,0.0
+Fireplace Qu_TA,-0.0
+Garage Type_Attchd,0.002626771787370982
+Garage Type_Basment,-0.00022940570778699242
+Garage Type_BuiltIn,0.0
+Garage Type_CarPort,-0.0015169094158697296
+Garage Type_Detchd,-0.0
+Garage Type_None,-0.0
+Garage Finish_None,-0.0
+Garage Finish_RFn,-0.0006699761891569094
+Garage Finish_Unf,0.0
+Garage Qual_Fa,-0.0030579141783379548
+Garage Qual_Gd,0.000309990225265598
+Garage Qual_None,-0.0
+Garage Qual_Po,0.0012273972116511032
+Garage Qual_TA,0.0
+Garage Cond_Fa,-0.008332805590103989
+Garage Cond_Gd,0.0007475479138386905
+Garage Cond_None,-0.0
+Garage Cond_Po,0.0014947118555125687
+Garage Cond_TA,0.0
+Paved Drive_P,0.0
+Paved Drive_Y,0.009056684100262119
+Pool QC_Fa,-0.0
+Pool QC_Gd,0.00217525356684844
+Pool QC_None,-0.0
+Pool QC_TA,0.0
+Fence_GdWo,-0.0009107734870731993
+Fence_MnPrv,0.0
+Fence_MnWw,-0.0009810420828788673
+Fence_None,0.000702351955219894
+Misc Feature_None,-0.0005287145338550655
+Misc Feature_Othr,3.369359365508969e-06
+Misc Feature_Shed,0.0
+Misc Feature_TenC,-0.0033614171612752273
+Sale Type_CWD,0.0009439600717689214
+Sale Type_Con,0.004668126290593974
+Sale Type_ConLD,-0.0
+Sale Type_ConLI,-0.002438280925144463
+Sale Type_ConLw,0.0
+Sale Type_New,0.017761999365665592
+Sale Type_Oth,0.0
+Sale Type_VWD,-0.0
+Sale Type_WD ,-0.0
+Sale Condition_AdjLand,0.008787509227644713
+Sale Condition_Alloca,0.004497851218501184
+Sale Condition_Family,0.0016003322284105555
+Sale Condition_Normal,0.028721886225830887
+Sale Condition_Partial,0.013375809722747758
